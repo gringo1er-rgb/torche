@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Torche</string>
+    <string name="turn_on">Allumer</string>
+    <string name="turn_off">Éteindre</string>
+    <string name="state_on">Torche allumée</string>
+    <string name="state_off">Torche éteinte</string>
+    <string name="no_flash">Cet appareil n’a pas de flash photo.</string>
+    <string name="perm_needed">Autorise l’accès à l’appareil photo pour allumer la torche.</string>
+    <string name="toggle_failed">Impossible de commander le flash.</string>
+    <string name="desc_on">Torche allumée — appuyer pour éteindre</string>
+    <string name="desc_off">Torche éteinte — appuyer pour allumer</string>
+    <string name="widget_hint">Astuce : appui long sur l’écran d’accueil → Widgets → Torche, pour allumer en un geste.</string>
+</resources>
